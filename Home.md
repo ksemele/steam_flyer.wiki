@@ -1,0 +1,3 @@
+# Welcome to the Steam Flyer wiki!
+
+А может быть документация будет и тут...
